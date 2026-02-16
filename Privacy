@@ -1,0 +1,61 @@
+1. Overview
+
+This application is a private automation tool developed for personal use to upload video content to a TikTok account via the TikTok Content Posting API.
+
+This application is not a public service and is not available to third parties.
+
+2. Information Collected
+
+This application may access the following information from TikTok after user authorization:
+
+TikTok account identifier
+
+Access tokens issued by TikTok
+
+Permission scopes granted during OAuth authorization
+
+No additional personal data is collected.
+
+3. How Information Is Used
+
+The information obtained through TikTok’s API is used solely for:
+
+Uploading video content
+
+Managing authorized posting permissions
+
+The application does not:
+
+Sell data
+
+Share data with third parties
+
+Use data for advertising
+
+Profile users
+
+4. Data Storage
+
+Access tokens are stored locally on the developer’s device for the purpose of authentication.
+
+No data is stored in external databases or shared with third parties.
+
+If the application is modified in the future to use server-side storage, this policy will be updated accordingly.
+
+5. Data Retention
+
+Access tokens are retained only as long as necessary to maintain authorized access.
+Users may revoke access at any time via their TikTok account settings.
+
+6. Third-Party Services
+
+This application interacts solely with TikTok’s official API.
+Use of TikTok is subject to TikTok’s own Privacy Policy and Terms of Service.
+
+7. Security
+
+Reasonable technical measures are taken to protect locally stored authentication credentials.
+
+8. Changes to This Policy
+
+This Privacy Policy may be updated if the functionality of the application changes.
